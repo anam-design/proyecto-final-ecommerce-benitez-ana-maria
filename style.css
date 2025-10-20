@@ -1,0 +1,207 @@
+*{box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* header */
+header{background-color:rgb(255, 255, 255) ;
+height: 100px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.carrito{margin-right: 30px;
+width: 40px;
+color:rgb(135, 191, 120);}
+
+
+.navbarcarrito{display: flex;
+justify-content: center;
+align-items: center;}
+
+.carrito:hover{color: rgb(255, 184, 152);}
+
+.buscador{display:flex;
+color:rgb(135, 191, 120);}
+.buscador:hover{color: rgb(255, 184, 152);}
+.input{width: 400px;}
+
+#lupa{margin-left: 5px;}
+.encabezado{ 
+color:rgb(135, 191, 120);
+
+display:flex;
+font-family: "Gravitas One";
+}
+
+/* Banner */
+.banner{background-color: rgb(135, 191, 120);
+display:flex;
+flex-direction: column;
+align-items: center;
+}
+.cupcakes{
+    display: flex;
+  
+   justify-content: space-between;
+   align-items: center;
+}
+.slogan{color:rgb(255, 255, 255);
+font-size:2vw;
+font-family: "Gravitas One";}
+
+ .nosotros{margin-top:50px;
+display: flex;
+align-items: center;
+justify-content: center; }   
+
+
+.nosotrosparrafo{ width: 700px;
+margin-left: 20px;
+font-family:"Roboto", sans-serif;
+color: rgb(135, 191, 120);
+font-size:20px;}
+
+.productos {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: rgba(255, 184, 152,0.2);   
+    margin-top: 50px;
+    }
+    .tarjeta-producto {
+        margin-top:50px;
+        margin-bottom: 50px;
+        justify-content:center;
+        align-items:center;
+
+
+        background-color:rgba(255, 184, 152, 0.4) ;
+         width: 30vw;
+        
+        border-radius: 10px;
+        
+    }
+    
+    .nombreproducto{font-family: "Gravitas One";
+    font-weight: lighter;
+    color: rgb(135, 191, 120);}
+
+    .precio {
+        font-weight: bold;
+        font-size: 20px;
+    }
+    .agregarcarrito{font-family: "Roboto", sans-serif;
+        padding: 3px;
+        color:rgb(255, 255, 255);
+        background-color:rgb(255, 184, 152);
+        border-color: rgb(255, 184, 152);
+
+    } 
+   
+/* formulario de contacto*/
+.secciondecontacto{display:flex;
+justify-content: center;
+align-items: center;}
+.formulario form{background-color: rgb(252, 228, 216);
+padding: 50px;
+margin:50px;
+width: 450px;
+height: 550px;
+border-top-left-radius: 200px;
+border-top-right-radius: 200px;
+display:flex;
+flex-direction:column;
+align-items: center;
+justify-content: center;}
+
+.formularioconsulta{margin-top:90px; 
+text-align: center;
+font-size: 16px;}
+ 
+.botonconsulta:hover{ background-color:rgb(255, 184, 152);}
+
+/* tabla*/
+table{
+    background-color: rgb(252, 228, 216);
+    border: 2px solid rgb(255, 184, 152);
+}
+caption{font-family: "Gravitas One";
+    font-weight: lighter;
+    color: rgb(255, 184, 152);
+font-size: 20px;}
+
+/* reseñas */
+.reseñas{display: grid;
+grid-template-columns: repeat(3,1fr);
+gap: 20px;
+padding:20px;
+}
+
+
+.card{padding:10px;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+background-color:rgba(135, 191, 120, 0.2) ;
+transition: transform 0.3s ease, box-shadow 0.3s ease;}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+   .reseñas{
+    grid-template-columns: 1fr;
+    }
+    .formulario input,
+    .formulario textarea {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+
+
+
+  
+
+/* pie de página */
+footer {display:flex; 
+    justify-content: center;
+    background-color: rgb(135, 191, 120);
+font-family:"Roboto", sans-serif;
+color:rgb(255, 255, 255)}
+
+
+a{color:rgb(255, 255, 255);
+text-decoration: none;
+margin: 10px;
+font-size: 26px;
+}
+
+.bienvenida{background-color: antiquewhite;}
+
+
+/* navegacion */
+nav{margin-right:10px;
+   
+}
+ul li {list-style: none;}
+ul li a {text-decoration: none;
+color:rgb(135, 191, 120);
+ font-family: "Merriweather", serif;
+font-size:medium;
+font-size: 15px;
+margin:6px;}
+a:hover{color:rgb(255, 184, 152);}
+/* header 
+.encabezado{background-color:rgb(255, 255, 255) ;
+display:flex;
+}
+
+nav{ display:flex;
+}
+.menu{justify-content: flex-end;
+    
+} */

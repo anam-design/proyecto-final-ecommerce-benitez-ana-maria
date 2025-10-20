@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<head>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title>Panadería AnaMar</title>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<html lang="es">
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<header>
+   
+    <div class="encabezado">
+        <img src="img/logo.png" alt="Logo de panadería" width="60px">
+        <h1>Panadería AnaMar</h1></div>
+         <div class="buscador">
+        <input class="input" type="text" placeholder="Buscar productos">
+        <i class="fa-solid fa-magnifying-glass" id="lupa"></i>
+        
+    </div>
+    <div class="navbarcarrito">
+        <div class="carrito">
+        <a href=" " target="_blank"></a>
+<i class="fa-solid fa-cart-flatbed"></i>
+    </div>
+
+   
+    <nav class="menu">
+         <ul>
+        <li><a href="#Inicio">Inicio</a></li>
+        <li><a href="#Nosotros">Nosotros</a></li>
+        <li><a href="#Productos">Productos</a></li>
+        <li><a href="#Contactos">Contacto</a></li>
+        
+        </ul>
+    </nav> 
+    </div>
+</header>
+
+<main>
+
+    <!-- Banner -->
+    <section class="banner">
+   
+        <div class="cupcakes">
+            <p class="slogan">Artesanal, natural y apto para todos</p>
+            <img  src="img/imagen.png" alt="Banner cupcakes" width="300"> 
+        </div>
+    </section>
+    <section class="nosotros" id="Nosotros">
+    <div class="video">
+
+         <video controls poster="img/preview.jpg" width="600">
+            <source src="video.mp4" type="video/mp4">
+        <track src="subtitulos.vtt" kind="subtitles" srclang="es" label="Español">
+        </video> 
+    </div> 
+    <p class="nosotrosparrafo">Somos una panadería artesanal sin gluten, dedicada a crear productos frescos,
+        saludables. Elaboramos cada receta con ingredientes de calidad y mucho cuidado,
+        para que disfrutes del sabor de lo casero con la tranquilidad de una opción libre de gluten.
+    </p>
+    </section>
+
+
+<section class="productos" id="Productos">
+    <article class="tarjeta-producto">
+        <img class= "imagenproducto" src="img/producto1.png" alt="Imagen de cupcakes" width="300px">
+        <h2 class="nombreproducto">Cupcakes Remolacha x6</h2>
+        <p class="descripcion"> Hechos con ingredientes frescos y nutritivos.<br>
+                               Sin azúcares refinados, libre de gluten.   </p>             
+        <p class="precio">$20.000</p>
+        <button class="agregarcarrito">Agregar al carrito</button>
+    </article>
+
+  
+    <article class="tarjeta-producto">
+        <img class= "imagenproducto" src="img/producto2.png" alt="Imagen de Medialunas" width="300px">
+        <h2 class="nombreproducto">Medialunas x6</h2>
+        <p class="descripcion">Hechas con ingredientes naturales y libres de gluten.</p>
+        <p class="precio">$25.000</p>
+        <button class="agregarcarrito">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="tarjeta-producto">
+        <img class= "imagenproducto" src="img/producto3.png" alt="Imagen de Panes" width="300px">
+        <h2 class="nombreproducto">Pan Francés</h2>
+        <p class="descripcion">Libre de gluten.</p>
+        <p class="precio">$6.000</p>
+        <button class="agregarcarrito">Agregar al carrito</button>
+    </article>
+
+   
+
+</section>
+<div class="secciondecontacto" id="Contactos">
+<section class="formulario">
+    <form action="https://formspree.io/f/xjkeayld" method="post">
+    <label for="nombre">Nombre:</label>
+     <input type="text" placeholder="Tu nombre" id="name" name="name" required>
+    <br>
+     <label for="correo">Correo electrónico: </label>
+     <input type="email" placeholder="Tu correo" id="correo" name="email" required>
+     <br> 
+     <label for="mensaje">Mensaje: </label>
+     <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+     <br>
+        <button class="botonconsulta" type="submit">Enviar</button>
+        <p class="formularioconsulta">Déjanos tu consulta y te responderemos a la brevedad. ¡Estamos para ayudarte!</p>
+</form>
+
+</section>
+
+<section class="tabla">
+    <table border="1">
+    <caption>Mensajes</caption>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+             <th>Correo</th>
+              <th>Mensaje corto</th>
+               <th>Estado del mensaje</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Sofía</td>
+            <td>SofíaD@gmail.com</td>
+            <td>Hola, necesito info</td>
+            <td>Respondido</td>
+        </tr>
+
+        <tr>
+            <td>Alejandro</td>
+            <td>AleN@gmail.com</td>
+            <td>Hola, necesito info</td>
+            <td rowspan="2">Mensajes pendientes de respuesta</td>
+        </tr>
+
+        <tr>
+            <td>Belly</td>
+            <td>BellyZ@gmail.com</td>
+            <td>Hola, necesito info</td>
+        </tr>
+    </tbody>
+</table>
+</section>
+</div>
+<section class="reseñas">
+    <div class="card">
+        <h2>Laura G.</h2>
+        <p>¡Me encanta la panadería! Siempre tienen pan recién horneado y todo tiene un sabor increible. Además el trato es muy amable.</p>
+    </div>
+    <div class="card">
+        <h2>Carlos M.</h2>
+        <p>Cada vez que paso no puedo resistirme a comprar algo. Los panes siempre están frescos y tienen una textura perfecta. ¡Recomendadísimo!</p>
+    </div>
+    <div class="card"> 
+          <h2>Patricia R.</h2>
+        <p>Descubrí la panadería hace poco y ya soy cliente habitual. Definitivamente volveré una y otra vez!</p>
+    </div>
+
+</section>
+</main>
+
+<footer><p class=""></p>
+    <section id="Contactos">
+  <a href="https://www.facebook.com/" target="_blank">
+<i class="fa-brands fa-facebook"></i>
+</a>
+<a href="https://www.instagram.com/" target="_blank">
+<i class="fa-brands fa-square-instagram"></i> 
+</a>
+<a href="https://www.whatsapp.com/" target="_blank">
+<i class="fa-solid fa-phone"></i> 
+</a>
+</section>
+</footer>
+</body>
+</html>
